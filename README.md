@@ -139,10 +139,13 @@ HR policies Handbook -RAG/
 ├── frontend/
 │   └── streamlit_app.py
 │
-├── evaluation/
-│
 ├── test_cleaning.py
 ├── requirements.txt
+├── screenshots/
+│   ├── chatbot_interface.png
+│   ├── chatbot_response.png
+│   └── fastapi_docs.png
+│
 ├── .gitignore
 └── README.md
 ```

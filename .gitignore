@@ -1,0 +1,33 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python environments
+.venv/
+venv/
+env/
+RAG_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# ChromaDB database
+chroma_db/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local HR handbook PDF
+data/documents/hr_policy.pdf

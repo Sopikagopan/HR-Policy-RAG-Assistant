@@ -1,0 +1,14 @@
+langchain
+langchain-groq
+langchain-community
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+pypdf
+python-dotenv
+chromadb
+streamlit
+fastapi
+uvicorn
+requests
+pydantic
